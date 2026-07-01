@@ -5,6 +5,7 @@
 using baitapbuoi14;
 using baitapbuoi14.bai_2;
 using baitapbuoi14.bai_3;
+using baitapbuoi14.Character;
 
 Dog d1 = new Dog("Dog");
 Cat c1 = new Cat("Cat");
@@ -47,4 +48,35 @@ bird.Fly();
 airplane.Fly();
 
 //Bai 4: Nhiều Interface
+// Dùng lại IFly bai 3
+
+Duck duck = new Duck("Duck");
+Fish fish = new Fish("Fish");
+Eagle eagle = new Eagle("Eagle");
+
+duck.Fly();
+duck.Swim();
+duck.Sound();
+
+eagle.Fly();
+eagle.Sound();
+
+fish.Swim();
+fish.Sound();
+
+//Bai 5: Character
+Warrior warrior = new Warrior("Warrior",500);
+Mage mage = new Mage("Mage",100);
+Archer archer = new Archer("Archer",350);
+
+warrior.Move();
+warrior.Attack();
+
+archer.Move();
+archer.Attack();
+
+mage.Move();
+mage.Attack(); 
+
+
 
