@@ -4,6 +4,7 @@
 
 using baitapbuoi14;
 using baitapbuoi14.bai_2;
+using baitapbuoi14.bai_3;
 
 Dog d1 = new Dog("Dog");
 Cat c1 = new Cat("Cat");
@@ -37,4 +38,13 @@ bike.Move();
 bike.Stop();
 
 //Bai 3: IFly
+Superman spm = new Superman();
+Bird bird = new Bird();
+Airplane airplane = new Airplane(1000);
+
+spm.Fly();
+bird.Fly();
+airplane.Fly();
+
+//Bai 4: Nhiều Interface
 
